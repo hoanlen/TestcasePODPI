@@ -69,3 +69,10 @@ htmlcov/
 target/
 build/
 out/
+
+# Backup files
+*.bak
+*.backup
+
+# Office temporary files
+~$*

@@ -1,0 +1,162 @@
+# G-clef优先级测试用例 - Compress
+# 生成时间: 2025-11-04 23:51:09
+#
+  1. TestCompressClass021.testConstructor
+  2. TestCompressClass021.testMethods
+  3. TestCompressClass021.testIntegration
+  4. TestCompressClass008.testConstructor
+  5. TestCompressClass008.testMethods
+  6. TestCompressClass008.testIntegration
+  7. TestCompressClass017.testConstructor
+  8. TestCompressClass017.testMethods
+  9. TestCompressClass017.testIntegration
+ 10. TestCompressClass020.testConstructor
+ 11. TestCompressClass020.testMethods
+ 12. TestCompressClass020.testIntegration
+ 13. TestCompressClass006.testConstructor
+ 14. TestCompressClass006.testMethods
+ 15. TestCompressClass006.testIntegration
+ 16. TestCompressClass019.testConstructor
+ 17. TestCompressClass019.testMethods
+ 18. TestCompressClass019.testIntegration
+ 19. TestCompressClass005.testConstructor
+ 20. TestCompressClass005.testMethods
+ 21. TestCompressClass005.testIntegration
+ 22. TestCompressClass013.testConstructor
+ 23. TestCompressClass013.testMethods
+ 24. TestCompressClass013.testIntegration
+ 25. TestCompressClass011.testConstructor
+ 26. TestCompressClass011.testMethods
+ 27. TestCompressClass011.testIntegration
+ 28. TestCompressClass001.testConstructor
+ 29. TestCompressClass001.testMethods
+ 30. TestCompressClass001.testIntegration
+ 31. TestCompressClass009.testConstructor
+ 32. TestCompressClass009.testMethods
+ 33. TestCompressClass009.testIntegration
+ 34. TestCompressClass014.testConstructor
+ 35. TestCompressClass014.testMethods
+ 36. TestCompressClass014.testIntegration
+ 37. TestCompressClass002.testConstructor
+ 38. TestCompressClass002.testMethods
+ 39. TestCompressClass002.testIntegration
+ 40. TestCompressClass018.testConstructor
+ 41. TestCompressClass018.testMethods
+ 42. TestCompressClass018.testIntegration
+ 43. TestCompressClass003.testConstructor
+ 44. TestCompressClass003.testMethods
+ 45. TestCompressClass003.testIntegration
+ 46. TestCompressClass010.testConstructor
+ 47. TestCompressClass010.testMethods
+ 48. TestCompressClass010.testIntegration
+ 49. TestCompressClass022.testConstructor
+ 50. TestCompressClass022.testMethods
+ 51. TestCompressClass022.testIntegration
+ 52. TestCompressClass016.testConstructor
+ 53. TestCompressClass016.testMethods
+ 54. TestCompressClass016.testIntegration
+ 55. TestCompressClass015.testConstructor
+ 56. TestCompressClass015.testMethods
+ 57. TestCompressClass015.testIntegration
+ 58. TestCompressClass000.testConstructor
+ 59. TestCompressClass000.testMethods
+ 60. TestCompressClass000.testIntegration
+ 61. TestCompressClass004.testConstructor
+ 62. TestCompressClass004.testMethods
+ 63. TestCompressClass004.testIntegration
+ 64. TestCompressClass007.testConstructor
+ 65. TestCompressClass007.testMethods
+ 66. TestCompressClass007.testIntegration
+ 67. TestCompressClass012.testConstructor
+ 68. TestCompressClass012.testMethods
+ 69. TestCompressClass012.testIntegration
+ 70. TestCompressClass049.testConstructor
+ 71. TestCompressClass049.testMethods
+ 72. TestCompressClass049.testIntegration
+ 73. TestCompressClass031.testConstructor
+ 74. TestCompressClass031.testMethods
+ 75. TestCompressClass031.testIntegration
+ 76. TestCompressClass027.testConstructor
+ 77. TestCompressClass027.testMethods
+ 78. TestCompressClass027.testIntegration
+ 79. TestCompressClass045.testConstructor
+ 80. TestCompressClass045.testMethods
+ 81. TestCompressClass045.testIntegration
+ 82. TestCompressClass028.testConstructor
+ 83. TestCompressClass028.testMethods
+ 84. TestCompressClass028.testIntegration
+ 85. TestCompressClass030.testConstructor
+ 86. TestCompressClass030.testMethods
+ 87. TestCompressClass030.testIntegration
+ 88. TestCompressClass041.testConstructor
+ 89. TestCompressClass041.testMethods
+ 90. TestCompressClass041.testIntegration
+ 91. TestCompressClass036.testConstructor
+ 92. TestCompressClass036.testMethods
+ 93. TestCompressClass036.testIntegration
+ 94. TestCompressClass047.testConstructor
+ 95. TestCompressClass047.testMethods
+ 96. TestCompressClass047.testIntegration
+ 97. TestCompressClass025.testConstructor
+ 98. TestCompressClass025.testMethods
+ 99. TestCompressClass025.testIntegration
+100. TestCompressClass024.testConstructor
+101. TestCompressClass024.testMethods
+102. TestCompressClass024.testIntegration
+103. TestCompressClass026.testConstructor
+104. TestCompressClass026.testMethods
+105. TestCompressClass026.testIntegration
+106. TestCompressClass029.testConstructor
+107. TestCompressClass029.testMethods
+108. TestCompressClass029.testIntegration
+109. TestCompressClass051.testConstructor
+110. TestCompressClass051.testMethods
+111. TestCompressClass051.testIntegration
+112. TestCompressClass034.testConstructor
+113. TestCompressClass034.testMethods
+114. TestCompressClass034.testIntegration
+115. TestCompressClass039.testConstructor
+116. TestCompressClass039.testMethods
+117. TestCompressClass039.testIntegration
+118. TestCompressClass050.testConstructor
+119. TestCompressClass050.testMethods
+120. TestCompressClass050.testIntegration
+121. TestCompressClass052.testConstructor
+122. TestCompressClass052.testMethods
+123. TestCompressClass052.testIntegration
+124. TestCompressClass043.testConstructor
+125. TestCompressClass043.testMethods
+126. TestCompressClass043.testIntegration
+127. TestCompressClass037.testConstructor
+128. TestCompressClass037.testMethods
+129. TestCompressClass037.testIntegration
+130. TestCompressClass046.testConstructor
+131. TestCompressClass046.testMethods
+132. TestCompressClass046.testIntegration
+133. TestCompressClass040.testConstructor
+134. TestCompressClass040.testMethods
+135. TestCompressClass040.testIntegration
+136. TestCompressClass032.testConstructor
+137. TestCompressClass032.testMethods
+138. TestCompressClass032.testIntegration
+139. TestCompressClass033.testConstructor
+140. TestCompressClass033.testMethods
+141. TestCompressClass033.testIntegration
+142. TestCompressClass023.testConstructor
+143. TestCompressClass023.testMethods
+144. TestCompressClass023.testIntegration
+145. TestCompressClass038.testConstructor
+146. TestCompressClass038.testMethods
+147. TestCompressClass038.testIntegration
+148. TestCompressClass035.testConstructor
+149. TestCompressClass035.testMethods
+150. TestCompressClass035.testIntegration
+151. TestCompressClass044.testConstructor
+152. TestCompressClass044.testMethods
+153. TestCompressClass044.testIntegration
+154. TestCompressClass048.testConstructor
+155. TestCompressClass048.testMethods
+156. TestCompressClass048.testIntegration
+157. TestCompressClass042.testConstructor
+158. TestCompressClass042.testMethods
+159. TestCompressClass042.testIntegration

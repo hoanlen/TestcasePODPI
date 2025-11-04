@@ -1,0 +1,144 @@
+# G-clef优先级测试用例 - Collections
+# 生成时间: 2025-11-04 23:51:09
+#
+  1. TestCollectionsClass007.testConstructor
+  2. TestCollectionsClass007.testMethods
+  3. TestCollectionsClass007.testIntegration
+  4. TestCollectionsClass017.testConstructor
+  5. TestCollectionsClass017.testMethods
+  6. TestCollectionsClass017.testIntegration
+  7. TestCollectionsClass006.testConstructor
+  8. TestCollectionsClass006.testMethods
+  9. TestCollectionsClass006.testIntegration
+ 10. TestCollectionsClass014.testConstructor
+ 11. TestCollectionsClass014.testMethods
+ 12. TestCollectionsClass014.testIntegration
+ 13. TestCollectionsClass000.testConstructor
+ 14. TestCollectionsClass000.testMethods
+ 15. TestCollectionsClass000.testIntegration
+ 16. TestCollectionsClass016.testConstructor
+ 17. TestCollectionsClass016.testMethods
+ 18. TestCollectionsClass016.testIntegration
+ 19. TestCollectionsClass002.testConstructor
+ 20. TestCollectionsClass002.testMethods
+ 21. TestCollectionsClass002.testIntegration
+ 22. TestCollectionsClass001.testConstructor
+ 23. TestCollectionsClass001.testMethods
+ 24. TestCollectionsClass001.testIntegration
+ 25. TestCollectionsClass008.testConstructor
+ 26. TestCollectionsClass008.testMethods
+ 27. TestCollectionsClass008.testIntegration
+ 28. TestCollectionsClass013.testConstructor
+ 29. TestCollectionsClass013.testMethods
+ 30. TestCollectionsClass013.testIntegration
+ 31. TestCollectionsClass004.testConstructor
+ 32. TestCollectionsClass004.testMethods
+ 33. TestCollectionsClass004.testIntegration
+ 34. TestCollectionsClass015.testConstructor
+ 35. TestCollectionsClass015.testMethods
+ 36. TestCollectionsClass015.testIntegration
+ 37. TestCollectionsClass021.testConstructor
+ 38. TestCollectionsClass021.testMethods
+ 39. TestCollectionsClass021.testIntegration
+ 40. TestCollectionsClass020.testConstructor
+ 41. TestCollectionsClass020.testMethods
+ 42. TestCollectionsClass020.testIntegration
+ 43. TestCollectionsClass018.testConstructor
+ 44. TestCollectionsClass018.testMethods
+ 45. TestCollectionsClass018.testIntegration
+ 46. TestCollectionsClass011.testConstructor
+ 47. TestCollectionsClass011.testMethods
+ 48. TestCollectionsClass011.testIntegration
+ 49. TestCollectionsClass009.testConstructor
+ 50. TestCollectionsClass009.testMethods
+ 51. TestCollectionsClass009.testIntegration
+ 52. TestCollectionsClass003.testConstructor
+ 53. TestCollectionsClass003.testMethods
+ 54. TestCollectionsClass003.testIntegration
+ 55. TestCollectionsClass005.testConstructor
+ 56. TestCollectionsClass005.testMethods
+ 57. TestCollectionsClass005.testIntegration
+ 58. TestCollectionsClass019.testConstructor
+ 59. TestCollectionsClass019.testMethods
+ 60. TestCollectionsClass019.testIntegration
+ 61. TestCollectionsClass010.testConstructor
+ 62. TestCollectionsClass010.testMethods
+ 63. TestCollectionsClass010.testIntegration
+ 64. TestCollectionsClass012.testConstructor
+ 65. TestCollectionsClass012.testMethods
+ 66. TestCollectionsClass012.testIntegration
+ 67. TestCollectionsClass025.testConstructor
+ 68. TestCollectionsClass025.testMethods
+ 69. TestCollectionsClass025.testIntegration
+ 70. TestCollectionsClass044.testConstructor
+ 71. TestCollectionsClass044.testMethods
+ 72. TestCollectionsClass044.testIntegration
+ 73. TestCollectionsClass041.testConstructor
+ 74. TestCollectionsClass041.testMethods
+ 75. TestCollectionsClass041.testIntegration
+ 76. TestCollectionsClass030.testConstructor
+ 77. TestCollectionsClass030.testMethods
+ 78. TestCollectionsClass030.testIntegration
+ 79. TestCollectionsClass027.testConstructor
+ 80. TestCollectionsClass027.testMethods
+ 81. TestCollectionsClass027.testIntegration
+ 82. TestCollectionsClass023.testConstructor
+ 83. TestCollectionsClass023.testMethods
+ 84. TestCollectionsClass023.testIntegration
+ 85. TestCollectionsClass039.testConstructor
+ 86. TestCollectionsClass039.testMethods
+ 87. TestCollectionsClass039.testIntegration
+ 88. TestCollectionsClass029.testConstructor
+ 89. TestCollectionsClass029.testMethods
+ 90. TestCollectionsClass029.testIntegration
+ 91. TestCollectionsClass024.testConstructor
+ 92. TestCollectionsClass024.testMethods
+ 93. TestCollectionsClass024.testIntegration
+ 94. TestCollectionsClass040.testConstructor
+ 95. TestCollectionsClass040.testMethods
+ 96. TestCollectionsClass040.testIntegration
+ 97. TestCollectionsClass038.testConstructor
+ 98. TestCollectionsClass038.testMethods
+ 99. TestCollectionsClass038.testIntegration
+100. TestCollectionsClass046.testConstructor
+101. TestCollectionsClass046.testMethods
+102. TestCollectionsClass046.testIntegration
+103. TestCollectionsClass022.testConstructor
+104. TestCollectionsClass022.testMethods
+105. TestCollectionsClass022.testIntegration
+106. TestCollectionsClass036.testConstructor
+107. TestCollectionsClass036.testMethods
+108. TestCollectionsClass036.testIntegration
+109. TestCollectionsClass034.testConstructor
+110. TestCollectionsClass034.testMethods
+111. TestCollectionsClass034.testIntegration
+112. TestCollectionsClass043.testConstructor
+113. TestCollectionsClass043.testMethods
+114. TestCollectionsClass043.testIntegration
+115. TestCollectionsClass031.testConstructor
+116. TestCollectionsClass031.testMethods
+117. TestCollectionsClass031.testIntegration
+118. TestCollectionsClass037.testConstructor
+119. TestCollectionsClass037.testMethods
+120. TestCollectionsClass037.testIntegration
+121. TestCollectionsClass033.testConstructor
+122. TestCollectionsClass033.testMethods
+123. TestCollectionsClass033.testIntegration
+124. TestCollectionsClass045.testConstructor
+125. TestCollectionsClass045.testMethods
+126. TestCollectionsClass045.testIntegration
+127. TestCollectionsClass032.testConstructor
+128. TestCollectionsClass032.testMethods
+129. TestCollectionsClass032.testIntegration
+130. TestCollectionsClass042.testConstructor
+131. TestCollectionsClass042.testMethods
+132. TestCollectionsClass042.testIntegration
+133. TestCollectionsClass028.testConstructor
+134. TestCollectionsClass028.testMethods
+135. TestCollectionsClass028.testIntegration
+136. TestCollectionsClass035.testConstructor
+137. TestCollectionsClass035.testMethods
+138. TestCollectionsClass035.testIntegration
+139. TestCollectionsClass026.testConstructor
+140. TestCollectionsClass026.testMethods
+141. TestCollectionsClass026.testIntegration

@@ -1,0 +1,267 @@
+# G-clef优先级测试用例 - Closure
+# 生成时间: 2025-11-04 23:51:09
+#
+  1. TestClosureClass046.testConstructor
+  2. TestClosureClass046.testMethods
+  3. TestClosureClass046.testIntegration
+  4. TestClosureClass031.testConstructor
+  5. TestClosureClass031.testMethods
+  6. TestClosureClass031.testIntegration
+  7. TestClosureClass059.testConstructor
+  8. TestClosureClass059.testMethods
+  9. TestClosureClass059.testIntegration
+ 10. TestClosureClass051.testConstructor
+ 11. TestClosureClass051.testMethods
+ 12. TestClosureClass051.testIntegration
+ 13. TestClosureClass035.testConstructor
+ 14. TestClosureClass035.testMethods
+ 15. TestClosureClass035.testIntegration
+ 16. TestClosureClass033.testConstructor
+ 17. TestClosureClass033.testMethods
+ 18. TestClosureClass033.testIntegration
+ 19. TestClosureClass028.testConstructor
+ 20. TestClosureClass028.testMethods
+ 21. TestClosureClass028.testIntegration
+ 22. TestClosureClass036.testConstructor
+ 23. TestClosureClass036.testMethods
+ 24. TestClosureClass036.testIntegration
+ 25. TestClosureClass025.testConstructor
+ 26. TestClosureClass025.testMethods
+ 27. TestClosureClass025.testIntegration
+ 28. TestClosureClass001.testConstructor
+ 29. TestClosureClass001.testMethods
+ 30. TestClosureClass001.testIntegration
+ 31. TestClosureClass032.testConstructor
+ 32. TestClosureClass032.testMethods
+ 33. TestClosureClass032.testIntegration
+ 34. TestClosureClass034.testConstructor
+ 35. TestClosureClass034.testMethods
+ 36. TestClosureClass034.testIntegration
+ 37. TestClosureClass053.testConstructor
+ 38. TestClosureClass053.testMethods
+ 39. TestClosureClass053.testIntegration
+ 40. TestClosureClass062.testConstructor
+ 41. TestClosureClass062.testMethods
+ 42. TestClosureClass062.testIntegration
+ 43. TestClosureClass049.testConstructor
+ 44. TestClosureClass049.testMethods
+ 45. TestClosureClass049.testIntegration
+ 46. TestClosureClass052.testConstructor
+ 47. TestClosureClass052.testMethods
+ 48. TestClosureClass052.testIntegration
+ 49. TestClosureClass029.testConstructor
+ 50. TestClosureClass029.testMethods
+ 51. TestClosureClass029.testIntegration
+ 52. TestClosureClass003.testConstructor
+ 53. TestClosureClass003.testMethods
+ 54. TestClosureClass003.testIntegration
+ 55. TestClosureClass065.testConstructor
+ 56. TestClosureClass065.testMethods
+ 57. TestClosureClass065.testIntegration
+ 58. TestClosureClass005.testConstructor
+ 59. TestClosureClass005.testMethods
+ 60. TestClosureClass005.testIntegration
+ 61. TestClosureClass063.testConstructor
+ 62. TestClosureClass063.testMethods
+ 63. TestClosureClass063.testIntegration
+ 64. TestClosureClass014.testConstructor
+ 65. TestClosureClass014.testMethods
+ 66. TestClosureClass014.testIntegration
+ 67. TestClosureClass064.testConstructor
+ 68. TestClosureClass064.testMethods
+ 69. TestClosureClass064.testIntegration
+ 70. TestClosureClass058.testConstructor
+ 71. TestClosureClass058.testMethods
+ 72. TestClosureClass058.testIntegration
+ 73. TestClosureClass027.testConstructor
+ 74. TestClosureClass027.testMethods
+ 75. TestClosureClass027.testIntegration
+ 76. TestClosureClass041.testConstructor
+ 77. TestClosureClass041.testMethods
+ 78. TestClosureClass041.testIntegration
+ 79. TestClosureClass047.testConstructor
+ 80. TestClosureClass047.testMethods
+ 81. TestClosureClass047.testIntegration
+ 82. TestClosureClass015.testConstructor
+ 83. TestClosureClass015.testMethods
+ 84. TestClosureClass015.testIntegration
+ 85. TestClosureClass007.testConstructor
+ 86. TestClosureClass007.testMethods
+ 87. TestClosureClass007.testIntegration
+ 88. TestClosureClass037.testConstructor
+ 89. TestClosureClass037.testMethods
+ 90. TestClosureClass037.testIntegration
+ 91. TestClosureClass040.testConstructor
+ 92. TestClosureClass040.testMethods
+ 93. TestClosureClass040.testIntegration
+ 94. TestClosureClass055.testConstructor
+ 95. TestClosureClass055.testMethods
+ 96. TestClosureClass055.testIntegration
+ 97. TestClosureClass006.testConstructor
+ 98. TestClosureClass006.testMethods
+ 99. TestClosureClass006.testIntegration
+100. TestClosureClass013.testConstructor
+101. TestClosureClass013.testMethods
+102. TestClosureClass013.testIntegration
+103. TestClosureClass050.testConstructor
+104. TestClosureClass050.testMethods
+105. TestClosureClass050.testIntegration
+106. TestClosureClass017.testConstructor
+107. TestClosureClass017.testMethods
+108. TestClosureClass017.testIntegration
+109. TestClosureClass019.testConstructor
+110. TestClosureClass019.testMethods
+111. TestClosureClass019.testIntegration
+112. TestClosureClass000.testConstructor
+113. TestClosureClass000.testMethods
+114. TestClosureClass000.testIntegration
+115. TestClosureClass045.testConstructor
+116. TestClosureClass045.testMethods
+117. TestClosureClass045.testIntegration
+118. TestClosureClass044.testConstructor
+119. TestClosureClass044.testMethods
+120. TestClosureClass044.testIntegration
+121. TestClosureClass060.testConstructor
+122. TestClosureClass060.testMethods
+123. TestClosureClass060.testIntegration
+124. TestClosureClass004.testConstructor
+125. TestClosureClass004.testMethods
+126. TestClosureClass004.testIntegration
+127. TestClosureClass010.testConstructor
+128. TestClosureClass010.testMethods
+129. TestClosureClass010.testIntegration
+130. TestClosureClass048.testConstructor
+131. TestClosureClass048.testMethods
+132. TestClosureClass048.testIntegration
+133. TestClosureClass011.testConstructor
+134. TestClosureClass011.testMethods
+135. TestClosureClass011.testIntegration
+136. TestClosureClass030.testConstructor
+137. TestClosureClass030.testMethods
+138. TestClosureClass030.testIntegration
+139. TestClosureClass026.testConstructor
+140. TestClosureClass026.testMethods
+141. TestClosureClass026.testIntegration
+142. TestClosureClass009.testConstructor
+143. TestClosureClass009.testMethods
+144. TestClosureClass009.testIntegration
+145. TestClosureClass012.testConstructor
+146. TestClosureClass012.testMethods
+147. TestClosureClass012.testIntegration
+148. TestClosureClass039.testConstructor
+149. TestClosureClass039.testMethods
+150. TestClosureClass039.testIntegration
+151. TestClosureClass061.testConstructor
+152. TestClosureClass061.testMethods
+153. TestClosureClass061.testIntegration
+154. TestClosureClass057.testConstructor
+155. TestClosureClass057.testMethods
+156. TestClosureClass057.testIntegration
+157. TestClosureClass021.testConstructor
+158. TestClosureClass021.testMethods
+159. TestClosureClass021.testIntegration
+160. TestClosureClass056.testConstructor
+161. TestClosureClass056.testMethods
+162. TestClosureClass056.testIntegration
+163. TestClosureClass042.testConstructor
+164. TestClosureClass042.testMethods
+165. TestClosureClass042.testIntegration
+166. TestClosureClass038.testConstructor
+167. TestClosureClass038.testMethods
+168. TestClosureClass038.testIntegration
+169. TestClosureClass043.testConstructor
+170. TestClosureClass043.testMethods
+171. TestClosureClass043.testIntegration
+172. TestClosureClass023.testConstructor
+173. TestClosureClass023.testMethods
+174. TestClosureClass023.testIntegration
+175. TestClosureClass054.testConstructor
+176. TestClosureClass054.testMethods
+177. TestClosureClass054.testIntegration
+178. TestClosureClass022.testConstructor
+179. TestClosureClass022.testMethods
+180. TestClosureClass022.testIntegration
+181. TestClosureClass018.testConstructor
+182. TestClosureClass018.testMethods
+183. TestClosureClass018.testIntegration
+184. TestClosureClass020.testConstructor
+185. TestClosureClass020.testMethods
+186. TestClosureClass020.testIntegration
+187. TestClosureClass024.testConstructor
+188. TestClosureClass024.testMethods
+189. TestClosureClass024.testIntegration
+190. TestClosureClass008.testConstructor
+191. TestClosureClass008.testMethods
+192. TestClosureClass008.testIntegration
+193. TestClosureClass016.testConstructor
+194. TestClosureClass016.testMethods
+195. TestClosureClass016.testIntegration
+196. TestClosureClass002.testConstructor
+197. TestClosureClass002.testMethods
+198. TestClosureClass002.testIntegration
+199. TestClosureClass081.testConstructor
+200. TestClosureClass081.testMethods
+201. TestClosureClass081.testIntegration
+202. TestClosureClass076.testConstructor
+203. TestClosureClass076.testMethods
+204. TestClosureClass076.testIntegration
+205. TestClosureClass075.testConstructor
+206. TestClosureClass075.testMethods
+207. TestClosureClass075.testIntegration
+208. TestClosureClass080.testConstructor
+209. TestClosureClass080.testMethods
+210. TestClosureClass080.testIntegration
+211. TestClosureClass082.testConstructor
+212. TestClosureClass082.testMethods
+213. TestClosureClass082.testIntegration
+214. TestClosureClass073.testConstructor
+215. TestClosureClass073.testMethods
+216. TestClosureClass073.testIntegration
+217. TestClosureClass083.testConstructor
+218. TestClosureClass083.testMethods
+219. TestClosureClass083.testIntegration
+220. TestClosureClass077.testConstructor
+221. TestClosureClass077.testMethods
+222. TestClosureClass077.testIntegration
+223. TestClosureClass087.testConstructor
+224. TestClosureClass087.testMethods
+225. TestClosureClass087.testIntegration
+226. TestClosureClass069.testConstructor
+227. TestClosureClass069.testMethods
+228. TestClosureClass069.testIntegration
+229. TestClosureClass068.testConstructor
+230. TestClosureClass068.testMethods
+231. TestClosureClass068.testIntegration
+232. TestClosureClass079.testConstructor
+233. TestClosureClass079.testMethods
+234. TestClosureClass079.testIntegration
+235. TestClosureClass072.testConstructor
+236. TestClosureClass072.testMethods
+237. TestClosureClass072.testIntegration
+238. TestClosureClass078.testConstructor
+239. TestClosureClass078.testMethods
+240. TestClosureClass078.testIntegration
+241. TestClosureClass085.testConstructor
+242. TestClosureClass085.testMethods
+243. TestClosureClass085.testIntegration
+244. TestClosureClass070.testConstructor
+245. TestClosureClass070.testMethods
+246. TestClosureClass070.testIntegration
+247. TestClosureClass071.testConstructor
+248. TestClosureClass071.testMethods
+249. TestClosureClass071.testIntegration
+250. TestClosureClass086.testConstructor
+251. TestClosureClass086.testMethods
+252. TestClosureClass086.testIntegration
+253. TestClosureClass066.testConstructor
+254. TestClosureClass066.testMethods
+255. TestClosureClass066.testIntegration
+256. TestClosureClass074.testConstructor
+257. TestClosureClass074.testMethods
+258. TestClosureClass074.testIntegration
+259. TestClosureClass084.testConstructor
+260. TestClosureClass084.testMethods
+261. TestClosureClass084.testIntegration
+262. TestClosureClass067.testConstructor
+263. TestClosureClass067.testMethods
+264. TestClosureClass067.testIntegration

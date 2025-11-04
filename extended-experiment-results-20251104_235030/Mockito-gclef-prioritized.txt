@@ -1,0 +1,162 @@
+# G-clef优先级测试用例 - Mockito
+# 生成时间: 2025-11-04 23:50:30
+#
+  1. TestMockitoClass012.testConstructor
+  2. TestMockitoClass012.testMethods
+  3. TestMockitoClass012.testIntegration
+  4. TestMockitoClass013.testConstructor
+  5. TestMockitoClass013.testMethods
+  6. TestMockitoClass013.testIntegration
+  7. TestMockitoClass000.testConstructor
+  8. TestMockitoClass000.testMethods
+  9. TestMockitoClass000.testIntegration
+ 10. TestMockitoClass003.testConstructor
+ 11. TestMockitoClass003.testMethods
+ 12. TestMockitoClass003.testIntegration
+ 13. TestMockitoClass011.testConstructor
+ 14. TestMockitoClass011.testMethods
+ 15. TestMockitoClass011.testIntegration
+ 16. TestMockitoClass005.testConstructor
+ 17. TestMockitoClass005.testMethods
+ 18. TestMockitoClass005.testIntegration
+ 19. TestMockitoClass006.testConstructor
+ 20. TestMockitoClass006.testMethods
+ 21. TestMockitoClass006.testIntegration
+ 22. TestMockitoClass015.testConstructor
+ 23. TestMockitoClass015.testMethods
+ 24. TestMockitoClass015.testIntegration
+ 25. TestMockitoClass018.testConstructor
+ 26. TestMockitoClass018.testMethods
+ 27. TestMockitoClass018.testIntegration
+ 28. TestMockitoClass016.testConstructor
+ 29. TestMockitoClass016.testMethods
+ 30. TestMockitoClass016.testIntegration
+ 31. TestMockitoClass009.testConstructor
+ 32. TestMockitoClass009.testMethods
+ 33. TestMockitoClass009.testIntegration
+ 34. TestMockitoClass008.testConstructor
+ 35. TestMockitoClass008.testMethods
+ 36. TestMockitoClass008.testIntegration
+ 37. TestMockitoClass007.testConstructor
+ 38. TestMockitoClass007.testMethods
+ 39. TestMockitoClass007.testIntegration
+ 40. TestMockitoClass010.testConstructor
+ 41. TestMockitoClass010.testMethods
+ 42. TestMockitoClass010.testIntegration
+ 43. TestMockitoClass004.testConstructor
+ 44. TestMockitoClass004.testMethods
+ 45. TestMockitoClass004.testIntegration
+ 46. TestMockitoClass014.testConstructor
+ 47. TestMockitoClass014.testMethods
+ 48. TestMockitoClass014.testIntegration
+ 49. TestMockitoClass002.testConstructor
+ 50. TestMockitoClass002.testMethods
+ 51. TestMockitoClass002.testIntegration
+ 52. TestMockitoClass001.testConstructor
+ 53. TestMockitoClass001.testMethods
+ 54. TestMockitoClass001.testIntegration
+ 55. TestMockitoClass017.testConstructor
+ 56. TestMockitoClass017.testMethods
+ 57. TestMockitoClass017.testIntegration
+ 58. TestMockitoClass037.testConstructor
+ 59. TestMockitoClass037.testMethods
+ 60. TestMockitoClass037.testIntegration
+ 61. TestMockitoClass051.testConstructor
+ 62. TestMockitoClass051.testMethods
+ 63. TestMockitoClass051.testIntegration
+ 64. TestMockitoClass044.testConstructor
+ 65. TestMockitoClass044.testMethods
+ 66. TestMockitoClass044.testIntegration
+ 67. TestMockitoClass023.testConstructor
+ 68. TestMockitoClass023.testMethods
+ 69. TestMockitoClass023.testIntegration
+ 70. TestMockitoClass040.testConstructor
+ 71. TestMockitoClass040.testMethods
+ 72. TestMockitoClass040.testIntegration
+ 73. TestMockitoClass027.testConstructor
+ 74. TestMockitoClass027.testMethods
+ 75. TestMockitoClass027.testIntegration
+ 76. TestMockitoClass036.testConstructor
+ 77. TestMockitoClass036.testMethods
+ 78. TestMockitoClass036.testIntegration
+ 79. TestMockitoClass041.testConstructor
+ 80. TestMockitoClass041.testMethods
+ 81. TestMockitoClass041.testIntegration
+ 82. TestMockitoClass035.testConstructor
+ 83. TestMockitoClass035.testMethods
+ 84. TestMockitoClass035.testIntegration
+ 85. TestMockitoClass019.testConstructor
+ 86. TestMockitoClass019.testMethods
+ 87. TestMockitoClass019.testIntegration
+ 88. TestMockitoClass026.testConstructor
+ 89. TestMockitoClass026.testMethods
+ 90. TestMockitoClass026.testIntegration
+ 91. TestMockitoClass045.testConstructor
+ 92. TestMockitoClass045.testMethods
+ 93. TestMockitoClass045.testIntegration
+ 94. TestMockitoClass031.testConstructor
+ 95. TestMockitoClass031.testMethods
+ 96. TestMockitoClass031.testIntegration
+ 97. TestMockitoClass029.testConstructor
+ 98. TestMockitoClass029.testMethods
+ 99. TestMockitoClass029.testIntegration
+100. TestMockitoClass046.testConstructor
+101. TestMockitoClass046.testMethods
+102. TestMockitoClass046.testIntegration
+103. TestMockitoClass050.testConstructor
+104. TestMockitoClass050.testMethods
+105. TestMockitoClass050.testIntegration
+106. TestMockitoClass034.testConstructor
+107. TestMockitoClass034.testMethods
+108. TestMockitoClass034.testIntegration
+109. TestMockitoClass022.testConstructor
+110. TestMockitoClass022.testMethods
+111. TestMockitoClass022.testIntegration
+112. TestMockitoClass020.testConstructor
+113. TestMockitoClass020.testMethods
+114. TestMockitoClass020.testIntegration
+115. TestMockitoClass033.testConstructor
+116. TestMockitoClass033.testMethods
+117. TestMockitoClass033.testIntegration
+118. TestMockitoClass039.testConstructor
+119. TestMockitoClass039.testMethods
+120. TestMockitoClass039.testIntegration
+121. TestMockitoClass032.testConstructor
+122. TestMockitoClass032.testMethods
+123. TestMockitoClass032.testIntegration
+124. TestMockitoClass028.testConstructor
+125. TestMockitoClass028.testMethods
+126. TestMockitoClass028.testIntegration
+127. TestMockitoClass042.testConstructor
+128. TestMockitoClass042.testMethods
+129. TestMockitoClass042.testIntegration
+130. TestMockitoClass024.testConstructor
+131. TestMockitoClass024.testMethods
+132. TestMockitoClass024.testIntegration
+133. TestMockitoClass047.testConstructor
+134. TestMockitoClass047.testMethods
+135. TestMockitoClass047.testIntegration
+136. TestMockitoClass030.testConstructor
+137. TestMockitoClass030.testMethods
+138. TestMockitoClass030.testIntegration
+139. TestMockitoClass021.testConstructor
+140. TestMockitoClass021.testMethods
+141. TestMockitoClass021.testIntegration
+142. TestMockitoClass043.testConstructor
+143. TestMockitoClass043.testMethods
+144. TestMockitoClass043.testIntegration
+145. TestMockitoClass049.testConstructor
+146. TestMockitoClass049.testMethods
+147. TestMockitoClass049.testIntegration
+148. TestMockitoClass038.testConstructor
+149. TestMockitoClass038.testMethods
+150. TestMockitoClass038.testIntegration
+151. TestMockitoClass052.testConstructor
+152. TestMockitoClass052.testMethods
+153. TestMockitoClass052.testIntegration
+154. TestMockitoClass025.testConstructor
+155. TestMockitoClass025.testMethods
+156. TestMockitoClass025.testIntegration
+157. TestMockitoClass048.testConstructor
+158. TestMockitoClass048.testMethods
+159. TestMockitoClass048.testIntegration

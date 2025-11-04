@@ -1,0 +1,237 @@
+# G-clef优先级测试用例 - Chart
+# 生成时间: 2025-11-04 23:50:30
+#
+  1. TestChartClass007.testConstructor
+  2. TestChartClass007.testMethods
+  3. TestChartClass007.testIntegration
+  4. TestChartClass005.testConstructor
+  5. TestChartClass005.testMethods
+  6. TestChartClass005.testIntegration
+  7. TestChartClass010.testConstructor
+  8. TestChartClass010.testMethods
+  9. TestChartClass010.testIntegration
+ 10. TestChartClass006.testConstructor
+ 11. TestChartClass006.testMethods
+ 12. TestChartClass006.testIntegration
+ 13. TestChartClass008.testConstructor
+ 14. TestChartClass008.testMethods
+ 15. TestChartClass008.testIntegration
+ 16. TestChartClass004.testConstructor
+ 17. TestChartClass004.testMethods
+ 18. TestChartClass004.testIntegration
+ 19. TestChartClass003.testConstructor
+ 20. TestChartClass003.testMethods
+ 21. TestChartClass003.testIntegration
+ 22. TestChartClass009.testConstructor
+ 23. TestChartClass009.testMethods
+ 24. TestChartClass009.testIntegration
+ 25. TestChartClass000.testConstructor
+ 26. TestChartClass000.testMethods
+ 27. TestChartClass000.testIntegration
+ 28. TestChartClass002.testConstructor
+ 29. TestChartClass002.testMethods
+ 30. TestChartClass002.testIntegration
+ 31. TestChartClass011.testConstructor
+ 32. TestChartClass011.testMethods
+ 33. TestChartClass011.testIntegration
+ 34. TestChartClass012.testConstructor
+ 35. TestChartClass012.testMethods
+ 36. TestChartClass012.testIntegration
+ 37. TestChartClass001.testConstructor
+ 38. TestChartClass001.testMethods
+ 39. TestChartClass001.testIntegration
+ 40. TestChartClass058.testConstructor
+ 41. TestChartClass058.testMethods
+ 42. TestChartClass058.testIntegration
+ 43. TestChartClass046.testConstructor
+ 44. TestChartClass046.testMethods
+ 45. TestChartClass046.testIntegration
+ 46. TestChartClass052.testConstructor
+ 47. TestChartClass052.testMethods
+ 48. TestChartClass052.testIntegration
+ 49. TestChartClass028.testConstructor
+ 50. TestChartClass028.testMethods
+ 51. TestChartClass028.testIntegration
+ 52. TestChartClass033.testConstructor
+ 53. TestChartClass033.testMethods
+ 54. TestChartClass033.testIntegration
+ 55. TestChartClass022.testConstructor
+ 56. TestChartClass022.testMethods
+ 57. TestChartClass022.testIntegration
+ 58. TestChartClass041.testConstructor
+ 59. TestChartClass041.testMethods
+ 60. TestChartClass041.testIntegration
+ 61. TestChartClass068.testConstructor
+ 62. TestChartClass068.testMethods
+ 63. TestChartClass068.testIntegration
+ 64. TestChartClass036.testConstructor
+ 65. TestChartClass036.testMethods
+ 66. TestChartClass036.testIntegration
+ 67. TestChartClass020.testConstructor
+ 68. TestChartClass020.testMethods
+ 69. TestChartClass020.testIntegration
+ 70. TestChartClass070.testConstructor
+ 71. TestChartClass070.testMethods
+ 72. TestChartClass070.testIntegration
+ 73. TestChartClass043.testConstructor
+ 74. TestChartClass043.testMethods
+ 75. TestChartClass043.testIntegration
+ 76. TestChartClass074.testConstructor
+ 77. TestChartClass074.testMethods
+ 78. TestChartClass074.testIntegration
+ 79. TestChartClass066.testConstructor
+ 80. TestChartClass066.testMethods
+ 81. TestChartClass066.testIntegration
+ 82. TestChartClass048.testConstructor
+ 83. TestChartClass048.testMethods
+ 84. TestChartClass048.testIntegration
+ 85. TestChartClass060.testConstructor
+ 86. TestChartClass060.testMethods
+ 87. TestChartClass060.testIntegration
+ 88. TestChartClass075.testConstructor
+ 89. TestChartClass075.testMethods
+ 90. TestChartClass075.testIntegration
+ 91. TestChartClass027.testConstructor
+ 92. TestChartClass027.testMethods
+ 93. TestChartClass027.testIntegration
+ 94. TestChartClass025.testConstructor
+ 95. TestChartClass025.testMethods
+ 96. TestChartClass025.testIntegration
+ 97. TestChartClass030.testConstructor
+ 98. TestChartClass030.testMethods
+ 99. TestChartClass030.testIntegration
+100. TestChartClass077.testConstructor
+101. TestChartClass077.testMethods
+102. TestChartClass077.testIntegration
+103. TestChartClass072.testConstructor
+104. TestChartClass072.testMethods
+105. TestChartClass072.testIntegration
+106. TestChartClass026.testConstructor
+107. TestChartClass026.testMethods
+108. TestChartClass026.testIntegration
+109. TestChartClass051.testConstructor
+110. TestChartClass051.testMethods
+111. TestChartClass051.testIntegration
+112. TestChartClass019.testConstructor
+113. TestChartClass019.testMethods
+114. TestChartClass019.testIntegration
+115. TestChartClass035.testConstructor
+116. TestChartClass035.testMethods
+117. TestChartClass035.testIntegration
+118. TestChartClass021.testConstructor
+119. TestChartClass021.testMethods
+120. TestChartClass021.testIntegration
+121. TestChartClass031.testConstructor
+122. TestChartClass031.testMethods
+123. TestChartClass031.testIntegration
+124. TestChartClass062.testConstructor
+125. TestChartClass062.testMethods
+126. TestChartClass062.testIntegration
+127. TestChartClass076.testConstructor
+128. TestChartClass076.testMethods
+129. TestChartClass076.testIntegration
+130. TestChartClass037.testConstructor
+131. TestChartClass037.testMethods
+132. TestChartClass037.testIntegration
+133. TestChartClass054.testConstructor
+134. TestChartClass054.testMethods
+135. TestChartClass054.testIntegration
+136. TestChartClass013.testConstructor
+137. TestChartClass013.testMethods
+138. TestChartClass013.testIntegration
+139. TestChartClass071.testConstructor
+140. TestChartClass071.testMethods
+141. TestChartClass071.testIntegration
+142. TestChartClass039.testConstructor
+143. TestChartClass039.testMethods
+144. TestChartClass039.testIntegration
+145. TestChartClass015.testConstructor
+146. TestChartClass015.testMethods
+147. TestChartClass015.testIntegration
+148. TestChartClass056.testConstructor
+149. TestChartClass056.testMethods
+150. TestChartClass056.testIntegration
+151. TestChartClass073.testConstructor
+152. TestChartClass073.testMethods
+153. TestChartClass073.testIntegration
+154. TestChartClass024.testConstructor
+155. TestChartClass024.testMethods
+156. TestChartClass024.testIntegration
+157. TestChartClass040.testConstructor
+158. TestChartClass040.testMethods
+159. TestChartClass040.testIntegration
+160. TestChartClass042.testConstructor
+161. TestChartClass042.testMethods
+162. TestChartClass042.testIntegration
+163. TestChartClass014.testConstructor
+164. TestChartClass014.testMethods
+165. TestChartClass014.testIntegration
+166. TestChartClass069.testConstructor
+167. TestChartClass069.testMethods
+168. TestChartClass069.testIntegration
+169. TestChartClass017.testConstructor
+170. TestChartClass017.testMethods
+171. TestChartClass017.testIntegration
+172. TestChartClass023.testConstructor
+173. TestChartClass023.testMethods
+174. TestChartClass023.testIntegration
+175. TestChartClass057.testConstructor
+176. TestChartClass057.testMethods
+177. TestChartClass057.testIntegration
+178. TestChartClass032.testConstructor
+179. TestChartClass032.testMethods
+180. TestChartClass032.testIntegration
+181. TestChartClass067.testConstructor
+182. TestChartClass067.testMethods
+183. TestChartClass067.testIntegration
+184. TestChartClass063.testConstructor
+185. TestChartClass063.testMethods
+186. TestChartClass063.testIntegration
+187. TestChartClass016.testConstructor
+188. TestChartClass016.testMethods
+189. TestChartClass016.testIntegration
+190. TestChartClass059.testConstructor
+191. TestChartClass059.testMethods
+192. TestChartClass059.testIntegration
+193. TestChartClass045.testConstructor
+194. TestChartClass045.testMethods
+195. TestChartClass045.testIntegration
+196. TestChartClass049.testConstructor
+197. TestChartClass049.testMethods
+198. TestChartClass049.testIntegration
+199. TestChartClass050.testConstructor
+200. TestChartClass050.testMethods
+201. TestChartClass050.testIntegration
+202. TestChartClass061.testConstructor
+203. TestChartClass061.testMethods
+204. TestChartClass061.testIntegration
+205. TestChartClass053.testConstructor
+206. TestChartClass053.testMethods
+207. TestChartClass053.testIntegration
+208. TestChartClass055.testConstructor
+209. TestChartClass055.testMethods
+210. TestChartClass055.testIntegration
+211. TestChartClass038.testConstructor
+212. TestChartClass038.testMethods
+213. TestChartClass038.testIntegration
+214. TestChartClass018.testConstructor
+215. TestChartClass018.testMethods
+216. TestChartClass018.testIntegration
+217. TestChartClass065.testConstructor
+218. TestChartClass065.testMethods
+219. TestChartClass065.testIntegration
+220. TestChartClass029.testConstructor
+221. TestChartClass029.testMethods
+222. TestChartClass029.testIntegration
+223. TestChartClass034.testConstructor
+224. TestChartClass034.testMethods
+225. TestChartClass034.testIntegration
+226. TestChartClass047.testConstructor
+227. TestChartClass047.testMethods
+228. TestChartClass047.testIntegration
+229. TestChartClass044.testConstructor
+230. TestChartClass044.testMethods
+231. TestChartClass044.testIntegration
+232. TestChartClass064.testConstructor
+233. TestChartClass064.testMethods
+234. TestChartClass064.testIntegration

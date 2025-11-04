@@ -1,0 +1,11 @@
+class_name,defect_score
+org.joda.time.DateTimeUtils,0.8254439384
+org.joda.time.format.DateTimeFormat,0.7254439384
+org.joda.time.format.DateTimeFormatter,0.7254439384
+org.joda.time.field.UnsupportedDurationField,0.6254439384
+org.joda.time.TestDateTimeComparator,0.5254439384
+org.joda.time.TestDateTimeUtils,0.5254439384
+org.joda.time.base.BaseDateTime,0.4254439384
+org.joda.time.DateTimeZone,0.3254439384
+org.joda.time.LocalDate,0.2254439384
+org.joda.time.LocalTime,0.1254439384

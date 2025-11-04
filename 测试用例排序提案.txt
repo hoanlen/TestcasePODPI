@@ -1,0 +1,15 @@
+基于缺陷预测信息的测试用例排序 
+Test Case Prioritization Based on Defect Prediction Information 
+Dr. Xiaoxing Yang 
+Difficulty (max 5): **** 
+(1) Aims and Objectives: 
+根据缺陷预测信息对测试用例进行排序。 
+The aim of this study is to sort test cases using defect prediction information. 
+(2) Background of The Project: 
+在软件测试领域，测试资源有限性与软件质量保障需求的矛盾始终是核心挑战。传统测试用例排序多依赖“经验优先级”或“随机排序”，存在缺陷发现效率低的问题。近年来，缺陷预测技术的发展，为解决上述问题提供了新路径：若能将 “缺陷预测信息” 与 “测试用例排序” 结合，让高缺陷率模块对应的测试用例优先执行，可直接提升测试资源的 “投入产出比”，成为当前软件测试优化的核心研究与应用方向。 
+(3) Expected Outcomes: 
+一种基于缺陷预测信息的测试用例排序方法。 
+(4) Required Platform/Programming Skills: 
+Deep learning libraries (TensorFlow, or PyTorch)，Python 
+References: (Please contact Dr. Xiaoxing Yang for more details) 
+ D. Paterson, J. Campos, R. Abreu, G. M. Kapfhammer, G. Fraser and P. McMinn, "An Empirical Study on the Use of Defect Prediction for Test Case Prioritization," 2019 12th IEEE Conference on Software Testing, Validation and Verification (ICST), Xi'an, China, 2019, pp. 346-357, doi: 10.1109/ICST.2019.00041.

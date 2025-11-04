@@ -1,0 +1,151 @@
+# 参考文献1.pdf 内容整理（纯文本+MD格式，适配图片/表格识别）
+## 一、文档基础信息
+- **标题**：An empirical study on the use of defect prediction for test case prioritization  
+- **作者**：David Paterson∗, José Campos†, Rui Abreu‡, Gregory M. Kapfhammer§, Gordon Fraser¶ and Phil McMinn∗  
+  - ∗University of Sheffield  
+  - †University of Washington  
+  - ‡INESC-ID and IST, U.Lisbon  
+  - §Allegheny College  
+  - ¶University of Passau  
+- **发表信息**：2019 12th IEEE Conference on Software Testing, Validation and Verification (ICST), 22-27 Apr 2019, Xian, China. IEEE, pp. 346-357. ISBN 9781728117379  
+- **DOI**：https://doi.org/10.1109/icst.2019.00041  
+- **版本**：Accepted Version  
+- **存储链接**：http://eprints.whiterose.ac.uk/163394/  
+
+
+## 二、摘要（Abstract）
+Test case prioritization has been extensively researched as a means for reducing the time taken to discover regressions in software. While many different strategies have been developed and evaluated, prior experiments have shown them to not be effective at prioritizing test suites to find real faults. This paper presents a test case prioritization strategy based on defect prediction, a technique that analyzes code features – such as the number of revisions and authors — to estimate the likelihood that any given Java class will contain a bug.  
+
+Intuitively, if defect prediction can accurately predict the class that is most likely to be buggy, a tool can prioritize tests to rapidly detect the defects in that class. We investigated how to configure a defect prediction tool, called Schwa, to maximize the likelihood of an accurate prediction, surfacing the link between perfect defect prediction and test case prioritization effectiveness.  
+
+Using 6 real-world Java programs containing 395 real faults, we conducted an empirical evaluation comparing this paper’s strategy, called G-clef, against eight existing test case prioritization strategies. The experiments reveal that using defect prediction to prioritize test cases reduces the number of test cases required to find a fault by on average 9.48% when compared with existing coverage-based strategies, and 10.5% when compared with existing history-based strategies.  
+
+
+## 三、关键定义与背景
+### 1. 测试用例优先级（Test Case Prioritization）
+- **目标**：通过优化测试用例执行顺序，最大化测试套件的故障检测能力，减少发现回归故障的时间。  
+- **定义（Definition 1）**：  
+  - 输入：测试套件T、T的所有排列集合PT、为PT中每个排列T'打分的函数f。  
+  - 问题：找到PT中的T'，使得对所有PT中不等于T'的T''，均满足f(T') ≥ f(T'')。  
+
+### 2. 缺陷预测（Bug Prediction）
+- **核心逻辑**：基于软件仓库历史数据（如版本控制记录），预测软件组件（如文件、类）未来出现故障的可能性。  
+- **关键预测因子**： prior bugs（历史故障）、prior changes（历史变更）（Graves et al. [6]）。  
+- **Schwa工具**：  
+  - 功能：从Git仓库提取提交信息（消息、作者、时间戳、修改文件、代码差异），计算Java类的故障概率。  
+  - 核心指标（3个）：  
+    1. Revisions（修订次数）：Java类被修改的频率；  
+    2. Fixes（修复次数）：Java类参与故障修复的频率；  
+    3. Authors（作者数量）：Java类被多个开发者修改的频率。  
+  - 计算模型：  
+    - 时间加权风险（TWR）：TWR(α) = 1/(1+e^(-12α+w))，其中α为归一化的故障修复提交时间戳（0.0=最早，1.0=最晚），w=2+((1-TR)×10)（TR为故障修复提交的时间范围，TR接近0.0时新提交权重更高）；  
+    - 故障概率（defect_c）：β_c经归一化后计算，β_c = 修订权重×∑TWR(修订) + 作者权重×∑TWR(作者) + 修复权重×∑TWR(修复)，defect_c = 1 - e^(-β_c)（值越高，类含故障可能性越大）。  
+
+
+## 四、G-clef策略设计
+### 1. 核心流程（Algorithm 1 G-clef）
+```markdown
+Input：
+- 待测试类集合 C = {c1, c2, ..., cn}  
+- 测试套件 T = ⟨t1, t2, ..., tm⟩  
+- 计算类ci故障概率的函数 b(ci)（即Schwa输出的defect_c）  
+- 计算测试tj覆盖类的函数 s(tj)  
+- 次要目标函数 g（用于排序测试用例）  
+Output：优先级排序后的测试套件 T'  
+
+步骤：
+1. 按 b(ci) 降序排序 C（故障概率最高的类优先）；  
+2. 初始化 T' 为空集；  
+3. 对每个 ci ∈ C：  
+   a. 筛选覆盖 ci 的测试用例集合 T'' = ⟨tj ∈ T | ci ∈ s(tj)⟩；  
+   b. 用次要目标函数 g 排序 T''，并将去重后的结果加入 T'；  
+4. 返回 T'
+```
+
+### 2. 关键配置项
+- **次要目标函数（Secondary Objective）**：  
+  1. Greedy（贪心）：按测试覆盖的语句总数排序；  
+  2. Additional Greedy（增量贪心）：按测试覆盖的未覆盖语句数排序；  
+  3. Random（随机）：随机排序，保证多样性；  
+  4. Constraint Solver（约束求解）：找到覆盖类所有代码行的最小测试子集。  
+- **类分组（Grouping Classes）**：  
+  - 解决问题：避免缺陷预测误判高故障概率的类（含大量测试用例）导致执行效率低。  
+  - 配置选项：1个类（默认）、总类数的5%、10%、25%。  
+
+
+## 五、实证评估（Empirical Evaluation）
+### 1. 实验设置
+- **实验对象（Subject Programs）**：DEFECTS4J数据集，含6个Java开源项目、395个可复现的真实故障。  
+- **工具依赖**：  
+  - 代码覆盖分析：GZoltar（按开发者工具链执行测试，保证覆盖数据真实性）；  
+  - 测试历史分析：自定义脚本（从版本控制中提取测试执行记录、失败次数、执行时间）；  
+  - 测试用例优先级工具：KANONIZO（实现4种覆盖策略、4种历史策略，并集成G-clef）。  
+- **评估指标**：触发故障的测试用例在优先级排序中的位置占比（例：1000个测试中排第50，占比5%）。  
+
+### 2. 研究问题与结果
+#### RQ1：G-clef的最优配置
+- **Schwa最优参数**（基于30个随机故障调优）：  
+  修订权重=0.6，修复权重=0.1，作者权重=0.3，TR值=0.0（对应w=12，新提交权重最高）。  
+- **Schwa预测效果**：对395个故障，故障类平均排名在前13.0%，平均defect_c=0.86。  
+- **G-clef配置**：  
+  - 真实缺陷预测场景：次要目标=Constraint Solver，类分组=1个类（5/6项目最优）；  
+  - 理想缺陷预测场景：次要目标=Additional Greedy（3/6项目最优）。  
+
+#### RQ2：G-clef vs 覆盖-based策略（365个故障）
+- **对比策略**：Greedy、Additional Greedy、Genetic Algorithm（遗传算法）、Random Search（随机搜索）。  
+- **核心结果**：  
+  - G-clef在1825个“项目-策略”组合中，1162个组合需执行的测试用例最少；  
+  - 统计显著性：95%置信度下，G-clef显著优于4种覆盖策略中的3种；  
+  - 平均效果：比覆盖策略少执行9.48%的测试用例。  
+
+#### RQ3：G-clef vs 历史-based策略（82个故障，触发测试有历史记录）
+- **对比策略**：ROCKET、MCCTCP、AFSAC、Elbaum et al.。  
+- **核心结果**：  
+  - G-clef在312个“项目-策略”组合中，199个组合需执行的测试用例最少；  
+  - 统计显著性：95%置信度下，G-clef显著优于4种历史策略中的3种；  
+  - 例外情况：Chart项目中历史策略更优（触发测试失败率达66.67%，历史数据有效）。  
+
+
+## 六、关键表格（文本化呈现，适配纯文本识别）
+### 表1：Schwa最优与最差配置对比（Top 3 vs Bottom 3）
+| 类型       | 修订权重 | 修复权重 | 作者权重 | 时间范围（TR） | 平均排名位置 | 标准差（σ） | 95%置信区间（CI）  |
+|------------|----------|----------|----------|----------------|--------------|-------------|---------------------|
+| Top 3      | 0.6      | 0.1      | 0.3      | 0.0            | 46.53        | 49.12       | [27.71, 63.97]       |
+| Top 3      | 0.7      | 0.1      | 0.2      | 0.4            | 46.57        | 49.49       | [29.00, 62.93]       |
+| Top 3      | 0.6      | 0.1      | 0.3      | 0.4            | 46.73        | 49.26       | [27.90, 63.33]       |
+| Bottom 3   | 0.1      | 0.6      | 0.3      | 1.0            | 88.07        | 109.20      | [43.82, 125.10]      |
+| Bottom 3   | 0.1      | 0.7      | 0.2      | 1.0            | 90.73        | 112.25      | [46.46, 127.09]      |
+| Bottom 3   | 0.1      | 0.8      | 0.1      | 1.0            | 91.43        | 109.50      | [52.14, 125.59]      |
+
+### 表2：Schwa最优配置下各项目故障类排名情况
+| 项目     | 排名总类数 | 相对排名位置（min） | 相对排名位置（max） | 相对排名位置（avg） | 标准差（σ） | 平均defect_c值 |
+|----------|------------|---------------------|---------------------|---------------------|-------------|----------------|
+| Chart    | 1016       | 0.1%                | 56.0%                | 16.6%                | 19.9        | 0.39           |
+| Closure  | 1478       | 0.1%                | 90.4%                | 9.2%                 | 15.6        | 0.89           |
+| Lang     | 344        | 0.3%                | 52.3%                | 12.8%                | 14.3        | 0.96           |
+| Math     | 1069       | 0.1%                | 94.0%                | 17.7%                | 21.3        | 0.91           |
+| Mockito  | 1018       | 0.1%                | 86.6%                | 10.6%                | 19.7        | 0.85           |
+| Time     | 585        | 0.1%                | 67.6%                | 12.6%                | 17.1        | 0.80           |
+| 整体     | 1046       | 0.1%                | 74.5%                | 13.0%                | 18.0        | 0.86           |
+
+### 表3：测试执行历史统计（各项目）
+| 项目     | 平均分析提交数 | 触发测试存在的提交占比 | 触发测试存在时的失败占比 |
+|----------|----------------|------------------------|--------------------------|
+| Chart    | 24.33          | 72.78%                 | 66.67%                   |
+| Closure  | 178.19         | 81.81%                 | 0.00%                    |
+| Lang     | 159.33         | 87.16%                 | 5.11%                    |
+| Math     | 382.61         | 77.38%                 | 5.56%                    |
+| Mockito  | 105.33         | 65.20%                 | 19.12%                   |
+| Time     | 35.67          | 100.00%                | 0.00%                    |
+
+
+## 七、结论与未来工作
+### 1. 结论
+- G-clef基于缺陷预测的测试用例优先级策略，在真实故障场景下显著优于多数现有策略：相比覆盖策略平均减少9.48%测试用例，相比历史策略平均减少10.5%测试用例；  
+- G-clef的鲁棒性更强：在所有6个项目中，从未被其他策略统计显著超越，适用于不同特性的Java项目。  
+
+### 2. 未来工作
+- 探索缺陷预测如何捕捉测试套件特性，对比其他策略的核心差异；  
+- 尝试基于软件特征（如Chidamber-Kemerer指标）的缺陷预测模型，优化G-clef；  
+- 开发新的次要目标函数，进一步减少触发故障所需的测试用例数；  
+- 研究编程语言对G-clef有效性的影响（当前仅针对Java）。
